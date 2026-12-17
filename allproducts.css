@@ -1,0 +1,56 @@
+/* all products page only */
+.all-products {
+    background: radial-gradient(circle at 0% 30%, rgba(122, 77, 255, 0.28), transparent 40%), var(--sb-bg);
+}
+.filter-card {
+    --bs-card-bg: rgba(29, 23, 87, 0.6);
+    --bs-card-border-color: rgba(165, 139, 255, 0.28);
+    --bs-card-border-radius: 1rem;
+    position: sticky;
+    top: 90px;
+}
+.filter-card .form-check {
+    margin-bottom: 0.5rem;
+}
+.filter-card .form-check-input:checked {
+    background-color: #7a4dff;
+    border-color: #7a4dff;
+}
+.filter-card .form-range::-webkit-slider-thumb {
+    background: #b79bff;
+}
+.filter-card .form-range::-moz-range-thumb {
+    background: #b79bff;
+}
+
+.card-light .card-footer .fw-bold {
+    color: #151040;
+}
+
+#sort {
+    --bs-form-select-bg-img: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23c9b6ff' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+    background-color: #1d1757;
+    border-color: rgba(165, 139, 255, 0.28);
+    border-radius: 999px;
+    padding: 0.45rem 2.25rem 0.45rem 1rem;
+    font-size: 0.85rem;
+}
+.thumb {
+    border-radius: 0.75rem;
+    background: linear-gradient(135deg, #5a2fe0, #cdbcff);
+    overflow: hidden;
+}
+.thumb i {
+    font-size: 3rem;
+    color: #fff;
+}
+.card-light .cat {
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #4a4468;
+}
+.card-light .btn-primary {
+    background: linear-gradient(90deg, #3a1d9c, #6d3df5);
+    box-shadow: none;
+}

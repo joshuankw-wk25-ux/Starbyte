@@ -1,0 +1,70 @@
+/* profile page only */
+.profile {
+    background: radial-gradient(circle at 0% 30%, rgba(122, 77, 255, 0.3), transparent 40%), var(--sb-bg);
+}
+.profile-card {
+    --bs-card-bg: #f1ecff;
+    --bs-card-color: #2a1a6b;
+    --bs-card-border-color: #b79bff;
+    --bs-card-border-radius: 1.25rem;
+    box-shadow: 0 0 40px rgba(122, 77, 255, 0.35);
+}
+.profile-card h1 {
+    color: #4a1f8c;
+    font-family: "Manrope", sans-serif;
+    font-weight: 800;
+}
+.profile-card .form-label {
+    color: #8a78d4;
+}
+.profile-card .form-control {
+    border-color: #e2daf7;
+    border-radius: 0.6rem;
+    color: #7d7799;
+    padding: 0.6rem 0.8rem;
+}
+.profile-card .form-control:read-only {
+    background: #fff;
+}
+.profile-card .btn-primary {
+    background: #4a1f8c;
+    box-shadow: none;
+}
+.profile-card .btn-primary:hover {
+    background: #5a2fe0;
+}
+.profile-card label.btn-primary {
+    background: #3a1673;
+}
+.avatar {
+    width: 72px;
+    height: 72px;
+    background: linear-gradient(135deg, #6d3df5, #e2daf7) center / cover;
+}
+
+/* footer: purple column titles + "Follow Us" row (like the design) */
+.footer-title {
+    color: #8b5cf6;
+}
+.follow-row .btn {
+    --bs-btn-color: #fff;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-border-color: rgba(255, 255, 255, 0.85);
+    --bs-btn-hover-bg: #4b2bb8;
+    --bs-btn-hover-border-color: #8b5cf6;
+    border-radius: 999px;
+    font-size: 0.7rem;
+    padding: 0.3rem 0.9rem;
+}
+.follow-divider {
+    width: 1px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.7);
+}
+.follow-row > a:not(.btn) {
+    color: #fff;
+    font-size: 1.1rem;
+}
+.follow-row > a:not(.btn):hover {
+    color: var(--sb-lilac);
+}

@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nova X1 Gaming PC – Starbyte</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans+JP:wght@100..900&family=Pangolin&display=swap"
+      rel="stylesheet" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous" />
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <!-- general -->
+    <link href="custom.css" rel="stylesheet" />
+    <!-- page css -->
+    <link href="product-detail.css" rel="stylesheet" />
+  </head>
+
+  <body class="product-detail">
+    <!-- nav: Bootstrap "Offcanvas navbar" -->
+    <nav class="navbar navbar-expand-md bg-primary sticky-top">
+      <div class="container">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+          aria-controls="offcanvasNavbar"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <a class="navbar-brand" href="index.html" aria-label="Starbyte home">
+          <img src="Rectangle 20.png" class="brand-logo" width="100" height="60" alt="" />
+        </a>
+        <!-- cart: phones only, right side -->
+        <a href="#" class="icon-btn d-md-none" aria-label="Cart"><i class="bi bi-cart3"></i></a>
+        <div
+          class="offcanvas offcanvas-start"
+          tabindex="-1"
+          id="offcanvasNavbar"
+          aria-labelledby="offcanvasNavbarLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Starbyte</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body align-items-md-center">
+            <ul class="navbar-nav mx-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="gadget.html">Gadgets</a></li>
+              <li class="nav-item"><a class="nav-link" href="membership.html">Membership</a></li>
+              <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+              <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+            </ul>
+            <div class="nav-icons d-flex gap-2">
+              <a href="#" class="icon-btn" id="searchBtn" aria-label="Search"><i class="bi bi-search"></i></a>
+              <a href="profile.html" class="icon-btn" aria-label="My account"><i class="bi bi-person"></i></a>
+              <a href="order-history.html" class="icon-btn d-none d-md-grid" aria-label="Cart"
+                ><i class="bi bi-cart3"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- nav end -->
+
+    <div class="section1 py-5">
+      <div class="container">
+        <div class="row g-5">
+          <!-- gallery: replace each img src with your own picture (data-src is the large version shown when a thumbnail is clicked) -->
+          <div class="col-lg-6">
+            <div class="main-tile ratio ratio-4x3 mb-3">
+              <img id="mainImage" src="image 1 (1).png" class="object-fit-cover" alt="Nova X1 Gaming PC" />
+            </div>
+            <div class="row row-cols-4 g-2">
+              <div class="col">
+                <button
+                  type="button"
+                  class="thumb-btn active ratio ratio-1x1 w-100"
+                  data-src="image 1 (1).png"
+                  aria-label="View image 1">
+                  <img src="image 1 (1).png" class="object-fit-cover" alt="Nova X1 Gaming PC, view 1" />
+                </button>
+              </div>
+              <div class="col">
+                <button
+                  type="button"
+                  class="thumb-btn ratio ratio-1x1 w-100"
+                  data-src="image 2.png"
+                  aria-label="View image 2">
+                  <img src="image 2.png" class="object-fit-cover" alt="Nova X1 Gaming PC, view 2" />
+                </button>
+              </div>
+              <div class="col">
+                <button
+                  type="button"
+                  class="thumb-btn ratio ratio-1x1 w-100"
+                  data-src="image 4.png"
+                  aria-label="View image 3">
+                  <img src="image 4.png" class="object-fit-cover" alt="Nova X1 Gaming PC, view 3" />
+                </button>
+              </div>
+              <div class="col">
+                <button
+                  type="button"
+                  class="thumb-btn ratio ratio-1x1 w-100"
+                  data-src="image 6.png"
+                  aria-label="View image 4">
+                  <img src="image 6.png" class="object-fit-cover" alt="Nova X1 Gaming PC, view 4" />
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- info -->
+          <div class="col-lg-6">
+            <h1 class="h2 fw-bold mb-1">Nova X1 Gaming PC</h1>
+            <p class="rating small mb-2">4.8 / 5 · 126 reviews</p>
+            <p class="h3 fw-bold mb-3">RM 5,999</p>
+            <p class="small">
+              A compact tower tuned for 1440p gaming and creative work, assembled and stress-tested in our workshop.
+            </p>
+
+            <p class="small mb-2">Memory</p>
+            <div class="mb-3" role="group" aria-label="Memory">
+              <input type="radio" class="btn-check" name="memory" id="m16" />
+              <label class="btn btn-outline-primary btn-sm" for="m16">16 GB</label>
+              <input type="radio" class="btn-check" name="memory" id="m32" />
+              <label class="btn btn-outline-primary btn-sm" for="m32">32 GB</label>
+              <input type="radio" class="btn-check" name="memory" id="m64" />
+              <label class="btn btn-outline-primary btn-sm" for="m64">64 GB</label>
+            </div>
+
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-4">
+              <div class="input-group qty-group">
+                <button class="btn btn-outline-light" type="button" id="minus" aria-label="Decrease quantity">
+                  <i class="bi bi-dash"></i>
+                </button>
+                <input type="text" class="form-control text-center" id="qty" value="1" readonly aria-label="Quantity" />
+                <button class="btn btn-outline-light" type="button" id="plus" aria-label="Increase quantity">
+                  <i class="bi bi-plus"></i>
+                </button>
+              </div>
+              <a href="order-history.html" class="btn btn-primary">Add to cart · <span id="addLabel">RM 5,999</span></a>
+              <button
+                type="button"
+                class="btn btn-outline-light rounded-circle wish"
+                id="wish"
+                aria-pressed="false"
+                aria-label="Add to wishlist">
+                <i class="bi bi-star"></i>
+              </button>
+            </div>
+
+            <!-- Bootstrap pills + tab content -->
+            <ul class="nav nav-pills mb-3" id="infoTabs" role="tablist">
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link"
+                  data-bs-toggle="pill"
+                  data-bs-target="#tab-desc"
+                  type="button"
+                  role="tab"
+                  aria-selected="false">
+                  Description
+                </button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link active"
+                  data-bs-toggle="pill"
+                  data-bs-target="#tab-specs"
+                  type="button"
+                  role="tab"
+                  aria-selected="true">
+                  Specs
+                </button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link"
+                  data-bs-toggle="pill"
+                  data-bs-target="#tab-reviews"
+                  type="button"
+                  role="tab"
+                  aria-selected="false">
+                  Reviews
+                </button>
+              </li>
+            </ul>
+            <div class="tab-content">
+              <div class="tab-pane fade" id="tab-desc" role="tabpanel" tabindex="0">
+                <p class="small">
+                  Built around an 8-core Ryzen 7 and a 12 GB graphics card, the Nova X1 handles 1440p gaming, video
+                  editing and multitasking. Every unit runs a 24-hour stress test before it ships.
+                </p>
+              </div>
+              <div class="tab-pane fade show active" id="tab-specs" role="tabpanel" tabindex="0">
+                <ul class="list-group list-group-flush small">
+                  <li class="list-group-item d-flex justify-content-between bg-transparent px-0">
+                    <span>CPU</span><span>Ryzen 7, 8 cores</span>
+                  </li>
+                  <li class="list-group-item d-flex justify-content-between bg-transparent px-0">
+                    <span>GPU</span><span>RTX-class, 12 GB</span>
+                  </li>
+                  <li class="list-group-item d-flex justify-content-between bg-transparent px-0">
+                    <span>Memory</span><span>32 GB DDR5</span>
+                  </li>
+                  <li class="list-group-item d-flex justify-content-between bg-transparent px-0">
+                    <span>Storage</span><span>1 TB NVMe Gen 4</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="tab-pane fade" id="tab-reviews" role="tabpanel" tabindex="0">
+                <p class="small">4.8 out of 5 from 126 reviews. Customer reviews will appear here.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- related products -->
+    <div class="section2 pb-5">
+      <div class="container">
+        <h2 class="h4 mb-4">Related products</h2>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+          <div class="col">
+            <div class="card card-light h-100">
+              <div class="card-body pb-2">
+                <div class="tile ratio ratio-4x3">
+                  <img src="Frame 43.png" class="object-fit-cover" alt="Lite Mini Desktop" />
+                </div>
+              </div>
+              <div class="card-body pt-0">
+                <span class="cat text-uppercase">PC</span>
+                <h5 class="card-title mb-0">Lite Mini Desktop</h5>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <span class="fw-bold">RM 2,399</span><a href="order-history.html" class="btn btn-primary btn-sm">Add</a>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card card-light h-100">
+              <div class="card-body pb-2">
+                <div class="tile ratio ratio-4x3">
+                  <img src="Frame 62(1).png" class="object-fit-cover" alt="Aero Laptop 14" />
+                </div>
+              </div>
+              <div class="card-body pt-0">
+                <span class="cat text-uppercase">Laptop</span>
+                <h5 class="card-title mb-0">Aero Laptop 14</h5>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <span class="fw-bold">RM 3,499</span><a href="order-history.html" class="btn btn-primary btn-sm">Add</a>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card card-light h-100">
+              <div class="card-body pb-2">
+                <div class="tile ratio ratio-4x3">
+                  <img src="Frame 53.png" class="object-fit-cover" alt="Studio Pro Workstation" />
+                </div>
+              </div>
+              <div class="card-body pt-0">
+                <span class="cat text-uppercase">PC</span>
+                <h5 class="card-title mb-0">Studio Pro Workstation</h5>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <span class="fw-bold">RM 7,899</span><a href="order-history.html" class="btn btn-primary btn-sm">Add</a>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card card-light h-100">
+              <div class="card-body pb-2">
+                <div class="tile ratio ratio-4x3">
+                  <img src="Frame 58.png" class="object-fit-cover" alt="Edge Mini PC" />
+                </div>
+              </div>
+              <div class="card-body pt-0">
+                <span class="cat text-uppercase">PC</span>
+                <h5 class="card-title mb-0">Edge Mini PC</h5>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <span class="fw-bold">RM 1,799</span><a href="order-history.html" class="btn btn-primary btn-sm">Add</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- footer -->
+    <div class="footer">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-md-6">
+            <div class="footer-logo">
+              <span>STARBYTE</span>
+            </div>
+            <p class="tagline">TECH TODAY . BETTER TOMORROW.</p>
+            <p class="sub-tagline">Discover smarter technology.<br />Experience better living.</p>
+          </div>
+          <div class="col-md-3">
+            <h5 class="footer-title">EXPLORE</h5>
+            <ul class="list-unstyled mb-0">
+              <li>
+                <span>Product</span
+                ><a href="gadget.html" class="p-1 lh-1" aria-label="Go to Product"><i class="bi bi-arrow-right"></i></a>
+              </li>
+              <li>
+                <span>Membership</span
+                ><a href="membership.html" class="p-1 lh-1" aria-label="Go to Membership"
+                  ><i class="bi bi-arrow-right"></i
+                ></a>
+              </li>
+              <li>
+                <span>About</span
+                ><a href="aboutus.html" class="p-1 lh-1" aria-label="Go to About"><i class="bi bi-arrow-right"></i></a>
+              </li>
+              <li>
+                <span>Special Offer</span
+                ><a href="index.html" class="p-1 lh-1" aria-label="Go to Special Offer"
+                  ><i class="bi bi-arrow-right"></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-3">
+            <h5 class="footer-title">STAY CONNECTED</h5>
+            <p class="small">Get the latest updates and our newest offers.</p>
+            <div class="input-group input-group-sm">
+              <input
+                type="email"
+                class="form-control rounded-start-pill ps-3"
+                placeholder="Email address"
+                aria-label="Email address" />
+              <button class="btn btn-primary rounded-end-pill px-3" type="button" aria-label="Send">
+                <i class="bi bi-arrow-right"></i>
+              </button>
+            </div>
+            <div class="social d-flex gap-2 mt-3">
+              <a href="https://www.instagram.com/" class="btn btn-outline-light rounded-circle" aria-label="Instagram"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="https://www.tiktok.com/" class="btn btn-outline-light rounded-circle" aria-label="TikTok"
+                ><i class="bi bi-tiktok"></i
+              ></a>
+              <a href="https://www.facebook.com/" class="btn btn-outline-light rounded-circle" aria-label="Facebook"
+                ><i class="bi bi-facebook"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <a href="legal.html#terms">Terms &amp; Conditions</a> | <a href="legal.html#cookies">Cookies Policy</a> |
+            <a href="legal.html#privacy">Privacy Policy</a>
+          </div>
+          <div class="col-md-6 text-md-end">Copyright &copy; 2026, Starbyte</div>
+        </div>
+      </div>
+    </div>
+    <!-- search pop-out: Bootstrap "Modal" -->
+    <div
+      class="modal fade search-modal"
+      id="searchModal"
+      tabindex="-1"
+      aria-labelledby="searchModalLabel"
+      aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header border-0 pb-0">
+            <h2 class="modal-title h5" id="searchModalLabel">Search Starbyte</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <form action="allproducts.html" method="get" role="search">
+              <div class="input-group input-group-lg">
+                <input
+                  type="search"
+                  class="form-control rounded-start-pill ps-4"
+                  id="searchInput"
+                  name="q"
+                  placeholder="Search gadgets, PCs, accessories..."
+                  aria-label="Search"
+                  autocomplete="off" />
+                <button class="btn btn-primary rounded-end-pill px-4" type="submit" aria-label="Search">
+                  <i class="bi bi-search"></i>
+                </button>
+              </div>
+            </form>
+            <p class="small mt-4 mb-2">Popular searches</p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="allproducts.html?q=gaming+pc" class="search-chip">Gaming PC</a>
+              <a href="allproducts.html?q=mouse" class="search-chip">Mouse</a>
+              <a href="allproducts.html?q=keyboard" class="search-chip">Keyboard</a>
+              <a href="allproducts.html?q=headphones" class="search-chip">Headphones</a>
+              <a href="allproducts.html?q=vr" class="search-chip">VR</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"></script>
+    <script>
+      (function () {
+        var btn = document.getElementById("searchBtn"),
+          modalEl = document.getElementById("searchModal"),
+          canvasEl = document.getElementById("offcanvasNavbar"),
+          input = document.getElementById("searchInput");
+        btn.addEventListener("click", function (e) {
+          e.preventDefault();
+          var modal = bootstrap.Modal.getOrCreateInstance(modalEl);
+          var canvas = bootstrap.Offcanvas.getInstance(canvasEl);
+          if (canvas && canvasEl.classList.contains("show")) {
+            // phone menu is open: close it first, then open the search
+            canvasEl.addEventListener("hidden.bs.offcanvas", function once() {
+              canvasEl.removeEventListener("hidden.bs.offcanvas", once);
+              modal.show();
+            });
+            canvas.hide();
+          } else {
+            modal.show();
+          }
+        });
+        modalEl.addEventListener("shown.bs.modal", function () {
+          input.focus();
+        });
+      })();
+    </script>
+    <script>
+      (function () {
+        var price = 5999,
+          qty = 1,
+          q = document.getElementById("qty"),
+          add = document.getElementById("addLabel");
+        function render() {
+          q.value = qty;
+          add.textContent = "RM " + (price * qty).toLocaleString("en-MY");
+        }
+        document.getElementById("minus").addEventListener("click", function () {
+          if (qty > 1) {
+            qty--;
+            render();
+          }
+        });
+        document.getElementById("plus").addEventListener("click", function () {
+          if (qty < 9) {
+            qty++;
+            render();
+          }
+        });
+        var main = document.getElementById("mainImage"),
+          thumbs = [].slice.call(document.querySelectorAll(".thumb-btn"));
+        thumbs.forEach(function (t) {
+          t.addEventListener("click", function () {
+            thumbs.forEach(function (x) {
+              x.classList.remove("active");
+            });
+            t.classList.add("active");
+            main.src = t.dataset.src;
+            main.alt = t.querySelector("img").alt;
+          });
+        });
+        var star = document.getElementById("wish");
+        star.addEventListener("click", function () {
+          var on = star.getAttribute("aria-pressed") === "true";
+          star.setAttribute("aria-pressed", String(!on));
+          star.firstElementChild.className = "bi " + (on ? "bi-star" : "bi-star-fill");
+        });
+      })();
+    </script>
+  </body>
+</html>

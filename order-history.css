@@ -1,0 +1,91 @@
+/* order history page only */
+.order-history {
+    background: radial-gradient(circle at 0% 30%, rgba(122, 77, 255, 0.3), transparent 40%), var(--sb-bg);
+}
+
+/* Bootstrap table styled as a header bar + rounded light rows */
+.orders {
+    --bs-table-bg: transparent;
+    --bs-table-color: #2a1a6b;
+    border-collapse: separate;
+    border-spacing: 0 0.6rem;
+    margin-bottom: 0;
+    font-size: 0.8rem;
+}
+.orders thead th {
+    background: #4b2bb8;
+    color: #fff;
+    font-weight: 600;
+    border: 0;
+    padding: 0.7rem 1rem;
+}
+.orders thead th:first-child {
+    border-radius: 0.6rem 0 0 0.6rem;
+}
+.orders thead th:last-child {
+    border-radius: 0 0.6rem 0.6rem 0;
+}
+.orders tbody td {
+    background: #f1ecff;
+    color: #2a1a6b;
+    border: 0;
+    padding: 0.8rem 1rem;
+}
+.orders tbody td:first-child {
+    border-radius: 0.6rem 0 0 0.6rem;
+}
+.orders tbody td:last-child {
+    border-radius: 0 0.6rem 0.6rem 0;
+}
+.orders .btn-outline-light {
+    --bs-btn-color: #4b2bb8;
+    --bs-btn-border-color: #8a6dff;
+    --bs-btn-hover-bg: #6d3df5;
+    --bs-btn-hover-border-color: #6d3df5;
+    --bs-btn-hover-color: #fff;
+    font-weight: 700;
+}
+
+/* status badges */
+.status {
+    font-weight: 700;
+    padding: 0.4em 0.9em;
+}
+.status-delivered {
+    background: #123a33;
+    color: #6ee7a8;
+}
+.status-shipped {
+    background: #1d2a78;
+    color: #56e4ff;
+}
+
+/* pagination */
+.pagination {
+    --bs-pagination-bg: #1d1757;
+    --bs-pagination-color: #d8ceff;
+    --bs-pagination-border-color: transparent;
+    --bs-pagination-hover-bg: #3a1d9c;
+    --bs-pagination-hover-color: #fff;
+    --bs-pagination-hover-border-color: transparent;
+    --bs-pagination-active-bg: #5a2fe0;
+    --bs-pagination-active-border-color: transparent;
+    --bs-pagination-focus-bg: #3a1d9c;
+    gap: 0.4rem;
+}
+.pagination .page-link {
+    border-radius: 0.5rem !important;
+    min-width: 2rem;
+    text-align: center;
+}
+
+/* modal */
+.modal-content {
+    background: #150d33;
+    border: 1px solid var(--sb-line);
+    border-radius: 1rem;
+}
+.modal-header,
+.modal-footer {
+    border-color: var(--sb-line);
+}

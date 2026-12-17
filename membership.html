@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Membership – Starbyte</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans+JP:wght@100..900&family=Pangolin&display=swap"
+      rel="stylesheet" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous" />
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <!-- general -->
+    <link href="custom.css" rel="stylesheet" />
+    <!-- page css -->
+    <link href="membership.css" rel="stylesheet" />
+  </head>
+
+  <body class="membership">
+    <!-- nav: Bootstrap "Offcanvas navbar" -->
+    <nav class="navbar navbar-expand-md bg-primary sticky-top">
+      <div class="container">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+          aria-controls="offcanvasNavbar"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <a class="navbar-brand" href="index.html" aria-label="Starbyte home">
+          <img src="Rectangle 20.png" class="brand-logo" width="100" height="60" alt="" />
+        </a>
+        <!-- cart: phones only, right side -->
+        <a href="order-history.html" class="icon-btn d-md-none" aria-label="Cart"><i class="bi bi-cart3"></i></a>
+        <div
+          class="offcanvas offcanvas-start"
+          tabindex="-1"
+          id="offcanvasNavbar"
+          aria-labelledby="offcanvasNavbarLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Starbyte</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body align-items-md-center">
+            <ul class="navbar-nav mx-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="gadget.html">Gadgets</a></li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="membership.html">Membership</a>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+              <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+            </ul>
+            <div class="nav-icons d-flex gap-2">
+              <a href="#" class="icon-btn" id="searchBtn" aria-label="Search"><i class="bi bi-search"></i></a>
+              <a href="profile.html" class="icon-btn" aria-label="My account"><i class="bi bi-person"></i></a>
+              <a href="order-history.html" class="icon-btn d-none d-md-grid" aria-label="Cart"
+                ><i class="bi bi-cart3"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- nav end -->
+
+    <!-- hero banner -->
+    <div class="section1">
+      <img src="Frame 62.png" class="img-fluid w-100" alt="Membership banner" />
+    </div>
+
+    <!-- intro -->
+    <div class="section2 py-5">
+      <div class="container text-center">
+        <h5 class="text-primary-emphasis">MEMBERSHIP</h5>
+        <p class="lead mx-auto intro-text">
+          Join STARBYTE Membership and enjoy exclusive benefits, earn reward points with every purchase, and unlock
+          exciting rewards. The more you shop, the more you earn!
+        </p>
+        <h2 class="display-5 fw-bold text-primary-emphasis mt-4">MEMBER BENEFITS</h2>
+      </div>
+    </div>
+
+    <!-- benefits: Bootstrap cards in a flush grid -->
+    <div class="section3 pb-5">
+      <div class="container">
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-0">
+          <div class="col">
+            <div class="card tile tile-1 h-100 rounded-0 text-white">
+              <div class="card-body d-flex gap-3">
+                <span class="small opacity-75">01</span>
+                <p class="mb-0 fw-semibold">Enjoy free shipping on every purchase with no minimum spending required.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card tile tile-2 h-100 rounded-0 text-white">
+              <div class="card-body d-flex gap-3">
+                <span class="small opacity-75">02</span>
+                <p class="mb-0 fw-semibold">
+                  Get free installation services for selected software, including Adobe Applications.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card tile tile-3 h-100 rounded-0 text-white">
+              <div class="card-body d-flex gap-3">
+                <span class="small opacity-75">03</span>
+                <p class="mb-0 fw-semibold">Shop with confidence with warranty coverage on selected products.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card tile tile-4 h-100 rounded-0 text-white">
+              <div class="card-body d-flex gap-3">
+                <span class="small opacity-75">04</span>
+                <p class="mb-0 fw-semibold">
+                  Our customer support team is always ready to assist you with any questions or concerns.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- how it works -->
+    <div class="section4 pb-5">
+      <div class="container text-center">
+        <h3 class="h5 mb-3">HOW IT WORKS ?</h3>
+        <p class="mx-auto narrow">
+          Enjoy exclusive rewards with every purchase! Simply join STARBYTE Membership, shop for your favourite
+          products, collect points and redeem exciting rewards.
+        </p>
+      </div>
+    </div>
+
+    <!-- ways to earn -->
+    <div class="section5 pb-5">
+      <div class="container">
+        <h3 class="h5 text-center mb-4">WAYS TO EARN POINTS</h3>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+          <div class="col">
+            <div class="card card-light h-100">
+              <div class="card-body d-flex gap-3">
+                <span class="display-6 fst-italic fw-semibold text-primary">01</span>
+                <div>
+                  <h5 class="card-title fs-6 fw-bold">CREATE AN ACCOUNT</h5>
+                  <p class="card-text small">Sign up for a STARBYTE membership and start your rewards journey.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card card-light h-100">
+              <div class="card-body d-flex gap-3">
+                <span class="display-6 fst-italic fw-semibold text-primary">02</span>
+                <div>
+                  <h5 class="card-title fs-6 fw-bold">SHOP &amp; EARN</h5>
+                  <p class="card-text small">Earn points every time you purchase selected products.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card card-light h-100">
+              <div class="card-body d-flex gap-3">
+                <span class="display-6 fst-italic fw-semibold text-primary">03</span>
+                <div>
+                  <h5 class="card-title fs-6 fw-bold">WRITE A REVIEW</h5>
+                  <p class="card-text small">Share your shopping experience and earn extra points.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card card-light h-100">
+              <div class="card-body d-flex gap-3">
+                <span class="display-6 fst-italic fw-semibold text-primary">04</span>
+                <div>
+                  <h5 class="card-title fs-6 fw-bold">REFER A FRIEND</h5>
+                  <p class="card-text small">Invite your friends to STARBYTE and enjoy referral rewards.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card card-light h-100">
+              <div class="card-body d-flex gap-3">
+                <span class="display-6 fst-italic fw-semibold text-primary">05</span>
+                <div>
+                  <h5 class="card-title fs-6 fw-bold">BIRTHDAY REWARDS</h5>
+                  <p class="card-text small">Celebrate your birthday with exclusive membership points.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card card-light h-100">
+              <div class="card-body d-flex gap-3">
+                <span class="display-6 fst-italic fw-semibold text-primary">06</span>
+                <div>
+                  <h5 class="card-title fs-6 fw-bold">SPECIAL PROMOTIONS</h5>
+                  <p class="card-text small">Participate in special campaigns to earn bonus points.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- spend more -->
+    <div class="section6 py-5">
+      <div class="container text-center">
+        <h3 class="h5 mb-3">SPEND MORE , SAVE MORE</h3>
+        <p class="mx-auto narrow">
+          The more you spend, the more points you earn! Enjoy greater rewards as you shop with STARBYTE. Every purchase
+          brings you one step closer to exciting rewards.
+        </p>
+      </div>
+    </div>
+
+    <!-- vip -->
+    <div class="section7 vip-band py-5">
+      <div class="container">
+        <div class="card vip-card text-center text-bg-primary bg-gradient mx-auto">
+          <div class="card-body p-4">
+            <h4 class="card-title">Vip Membership</h4>
+            <p class="card-text fw-bold">RM120 / Permanent</p>
+            <a href="#" class="btn btn-dark px-5">Join Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- footer -->
+    <div class="footer">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-md-6">
+            <div class="footer-logo">
+              <span>STARBYTE</span>
+            </div>
+            <p class="tagline">TECH TODAY . BETTER TOMORROW.</p>
+            <p class="sub-tagline">Discover smarter technology.<br />Experience better living.</p>
+          </div>
+          <div class="col-md-3">
+            <h5 class="footer-title">EXPLORE</h5>
+            <ul class="list-unstyled mb-0">
+              <li>
+                <span>Product</span
+                ><a href="gadget.html" class="p-1 lh-1" aria-label="Go to Product"><i class="bi bi-arrow-right"></i></a>
+              </li>
+              <li>
+                <span>Membership</span
+                ><a href="membership.html" class="p-1 lh-1" aria-label="Go to Membership"
+                  ><i class="bi bi-arrow-right"></i
+                ></a>
+              </li>
+              <li>
+                <span>About</span
+                ><a href="aboutus.html" class="p-1 lh-1" aria-label="Go to About"><i class="bi bi-arrow-right"></i></a>
+              </li>
+              <li>
+                <span>Special Offer</span
+                ><a href="index.html" class="p-1 lh-1" aria-label="Go to Special Offer"
+                  ><i class="bi bi-arrow-right"></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-3">
+            <h5 class="footer-title">STAY CONNECTED</h5>
+            <p class="small">Get the latest updates and our newest offers.</p>
+            <div class="input-group input-group-sm">
+              <input
+                type="email"
+                class="form-control rounded-start-pill ps-3"
+                placeholder="Email address"
+                aria-label="Email address" />
+              <button class="btn btn-primary rounded-end-pill px-3" type="button" aria-label="Send">
+                <i class="bi bi-arrow-right"></i>
+              </button>
+            </div>
+            <div class="social d-flex gap-2 mt-3">
+              <a href="https://www.instagram.com/" class="btn btn-outline-light rounded-circle" aria-label="Instagram"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="https://www.tiktok.com/" class="btn btn-outline-light rounded-circle" aria-label="TikTok"
+                ><i class="bi bi-tiktok"></i
+              ></a>
+              <a href="https://www.facebook.com/" class="btn btn-outline-light rounded-circle" aria-label="Facebook"
+                ><i class="bi bi-facebook"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <a href="legal.html#terms">Terms &amp; Conditions</a> | <a href="legal.html#cookies">Cookies Policy</a> |
+            <a href="legal.html#privacy">Privacy Policy</a>
+          </div>
+          <div class="col-md-6 text-md-end">Copyright &copy; 2026, Starbyte</div>
+        </div>
+      </div>
+    </div>
+    <!-- search pop-out: Bootstrap "Modal" -->
+    <div
+      class="modal fade search-modal"
+      id="searchModal"
+      tabindex="-1"
+      aria-labelledby="searchModalLabel"
+      aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header border-0 pb-0">
+            <h2 class="modal-title h5" id="searchModalLabel">Search Starbyte</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <form action="allproducts.html" method="get" role="search">
+              <div class="input-group input-group-lg">
+                <input
+                  type="search"
+                  class="form-control rounded-start-pill ps-4"
+                  id="searchInput"
+                  name="q"
+                  placeholder="Search gadgets, PCs, accessories..."
+                  aria-label="Search"
+                  autocomplete="off" />
+                <button class="btn btn-primary rounded-end-pill px-4" type="submit" aria-label="Search">
+                  <i class="bi bi-search"></i>
+                </button>
+              </div>
+            </form>
+            <p class="small mt-4 mb-2">Popular searches</p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="allproducts.html?q=gaming+pc" class="search-chip">Gaming PC</a>
+              <a href="allproducts.html?q=mouse" class="search-chip">Mouse</a>
+              <a href="allproducts.html?q=keyboard" class="search-chip">Keyboard</a>
+              <a href="allproducts.html?q=headphones" class="search-chip">Headphones</a>
+              <a href="allproducts.html?q=vr" class="search-chip">VR</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"></script>
+    <script>
+      (function () {
+        var btn = document.getElementById("searchBtn"),
+          modalEl = document.getElementById("searchModal"),
+          canvasEl = document.getElementById("offcanvasNavbar"),
+          input = document.getElementById("searchInput");
+        btn.addEventListener("click", function (e) {
+          e.preventDefault();
+          var modal = bootstrap.Modal.getOrCreateInstance(modalEl);
+          var canvas = bootstrap.Offcanvas.getInstance(canvasEl);
+          if (canvas && canvasEl.classList.contains("show")) {
+            // phone menu is open: close it first, then open the search
+            canvasEl.addEventListener("hidden.bs.offcanvas", function once() {
+              canvasEl.removeEventListener("hidden.bs.offcanvas", once);
+              modal.show();
+            });
+            canvas.hide();
+          } else {
+            modal.show();
+          }
+        });
+        modalEl.addEventListener("shown.bs.modal", function () {
+          input.focus();
+        });
+      })();
+    </script>
+  </body>
+</html>

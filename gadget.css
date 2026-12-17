@@ -1,0 +1,51 @@
+/* gadgets page only */
+.gadgets {
+    background: radial-gradient(circle at 0% 55%, rgba(122, 77, 255, 0.28), transparent 42%), var(--sb-bg);
+}
+.section1 h1 {
+    font-family: var(--sb-display);
+    line-height: 1.1;
+}
+.section1 p {
+    max-width: 44ch;
+    font-size: 0.92rem;
+}
+.stats strong {
+    font-family: var(--sb-display);
+    font-size: 1.2rem;
+}
+.orbit {
+    width: 100%;
+    max-width: 440px;
+    height: auto;
+    overflow: visible;
+}
+.orbit .ring {
+    fill: none;
+    stroke: #2e2878;
+    stroke-width: 1.5;
+}
+.orbit .ring.dash {
+    stroke: #6d5fc7;
+    stroke-dasharray: 4 6;
+}
+.orbit .sat rect {
+    fill: #150d33;
+    stroke: #3a2f95;
+    filter: drop-shadow(0 0 8px rgba(122, 77, 255, 0.6));
+}
+.orbit .sat g {
+    fill: none;
+    stroke: #56e4ff;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.view-all {
+    color: #56e4ff;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+.card-light .card-footer .fw-bold {
+    color: #151040;
+}

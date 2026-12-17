@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us – Starbyte</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans+JP:wght@100..900&family=Pangolin&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- general -->
+  <link href="custom.css" rel="stylesheet">
+  <!-- page css -->
+  <link href="contact.css" rel="stylesheet">
+</head>
+
+<body class="contact">
+  <!-- nav: Bootstrap "Offcanvas navbar" -->
+    <nav class="navbar navbar-expand-md bg-primary sticky-top">
+      <div class="container">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+          aria-controls="offcanvasNavbar"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <a class="navbar-brand" href="index.html" aria-label="Starbyte home">
+          <img src="Rectangle 20.png" class="brand-logo" width="100" height="60" alt="" />
+        </a>
+      <!-- cart: phones only, right side -->
+      <a href="order-history.html" class="icon-btn d-md-none" aria-label="Cart"><i class="bi bi-cart3"></i></a>
+      <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Starbyte</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body align-items-md-center">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="gadget.html">Gadgets</a></li>
+            <li class="nav-item"><a class="nav-link" href="membership.html">Membership</a></li>
+            <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+          </ul>
+          <div class="nav-icons d-flex gap-2">
+            <a href="#" class="icon-btn" id="searchBtn" aria-label="Search"><i class="bi bi-search"></i></a>
+            <a href="profile.html" class="icon-btn" aria-label="My account"><i class="bi bi-person"></i></a>
+            <a href="order-history.html" class="icon-btn d-none d-md-grid" aria-label="Cart"><i class="bi bi-cart3"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!-- nav end -->
+
+  <div class="section1 py-5">
+    <div class="container">
+      <div class="row g-5">
+        <!-- contact details -->
+        <div class="col-lg-6">
+          <h1 class="display-4 fw-bold text-primary-emphasis mb-4">Contact us</h1>
+          <p class="small mb-5 intro">Have questions or need assistance? StarByte is always here to help! Whether you need product information, recommendations, or support with your purchase, feel free to contact us. Our team is happy to assist you and provide the best shopping experience. Stay connected with StarByte, where technology meets convenience!</p>
+          <ul class="list-unstyled details">
+            <li><span class="small">Call us</span><a href="tel:01133187357" class="d-block fw-bold">011-33187357</a></li>
+            <li><span class="small">Email us</span><a href="mailto:Starbyte@gmail.com" class="d-block fw-bold">Starbyte@gmail.com</a></li>
+            <li><span class="small">Visit us</span><span class="d-block fw-bold">Tarumt Hostel J block</span></li>
+          </ul>
+        </div>
+
+        <!-- message form: Bootstrap card (light colour mode) + form grid + validation -->
+        <div class="col-lg-6">
+          <div class="card contact-card" data-bs-theme="light">
+            <div class="card-body p-4">
+              <h2 class="h6 fw-bold mb-1">Send us a message</h2>
+              <p class="small mb-4">Questions about a product or your purchase? Let’s talk.</p>
+              <form id="contactForm" class="row g-3 needs-validation" novalidate>
+                <div class="col-md-6">
+                  <label for="name" class="form-label small">Full name</label>
+                  <input type="text" class="form-control" id="name" placeholder="Your name" autocomplete="name" required>
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label small">Email address</label>
+                  <input type="email" class="form-control" id="email" placeholder="you@example.com" autocomplete="email" required>
+                  <div class="invalid-feedback">Please enter a valid email.</div>
+                </div>
+                <div class="col-12">
+                  <label for="subject" class="form-label small">Subject</label>
+                  <input type="text" class="form-control" id="subject" placeholder="How can we help?" required>
+                  <div class="invalid-feedback">Please add a subject.</div>
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label small">Message</label>
+                  <textarea class="form-control" id="message" rows="3" placeholder="Tell us about your question or order…" required></textarea>
+                  <div class="invalid-feedback">Please write a message.</div>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="agree" required>
+                    <label class="form-check-label small" for="agree">I agree to the Privacy Policy.</label>
+                    <div class="invalid-feedback">Please agree before sending.</div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="alert alert-success d-none" id="sent" role="alert">Thank you! Your message has been sent. We will reply soon.</div>
+                  <button type="submit" class="btn btn-primary w-100">Send message</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- footer -->
+    <div class="footer">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-md-6">
+            <div class="footer-logo">
+              <span>STARBYTE</span>
+            </div>
+            <p class="tagline">TECH TODAY . BETTER TOMORROW.</p>
+            <p class="sub-tagline">Discover smarter technology.<br />Experience better living.</p>
+          </div>
+        <div class="col-md-3">
+          <h5 class="footer-title">EXPLORE</h5>
+          <ul class="list-unstyled mb-0">
+            <li><span>Product</span><a href="gadget.html" class="p-1 lh-1" aria-label="Go to Product"><i class="bi bi-arrow-right"></i></a></li>
+            <li><span>Membership</span><a href="membership.html" class="p-1 lh-1" aria-label="Go to Membership"><i class="bi bi-arrow-right"></i></a></li>
+            <li><span>About</span><a href="aboutus.html" class="p-1 lh-1" aria-label="Go to About"><i class="bi bi-arrow-right"></i></a></li>
+            <li><span>Special Offer</span><a href="index.html" class="p-1 lh-1" aria-label="Go to Special Offer"><i class="bi bi-arrow-right"></i></a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5 class="footer-title">STAY CONNECTED</h5>
+          <p class="small">Get the latest updates and our newest offers.</p>
+          <div class="input-group input-group-sm">
+            <input type="email" class="form-control rounded-start-pill ps-3" placeholder="Email address" aria-label="Email address">
+            <button class="btn btn-primary rounded-end-pill px-3" type="button" aria-label="Send"><i class="bi bi-arrow-right"></i></button>
+          </div>
+            <div class="social d-flex gap-2 mt-3">
+              <a href="https://www.instagram.com/" class="btn btn-outline-light rounded-circle" aria-label="Instagram"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="https://www.tiktok.com/" class="btn btn-outline-light rounded-circle" aria-label="TikTok"
+                ><i class="bi bi-tiktok"></i
+              ></a>
+              <a href="https://www.facebook.com/" class="btn btn-outline-light rounded-circle" aria-label="Facebook"
+                ><i class="bi bi-facebook"></i></a>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="copyright">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">Terms &amp; Conditions | Cookies Policy | Privacy Policy</div>
+        <div class="col-md-6 text-md-end">Copyright &copy; 2026, Starbyte</div>
+      </div>
+    </div>
+  </div>
+    <!-- search pop-out: Bootstrap "Modal" -->
+    <div class="modal fade search-modal" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header border-0 pb-0">
+            <h2 class="modal-title h5" id="searchModalLabel">Search Starbyte</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <form action="allproducts.html" method="get" role="search">
+              <div class="input-group input-group-lg">
+                <input
+                  type="search"
+                  class="form-control rounded-start-pill ps-4"
+                  id="searchInput"
+                  name="q"
+                  placeholder="Search gadgets, PCs, accessories..."
+                  aria-label="Search"
+                  autocomplete="off" />
+                <button class="btn btn-primary rounded-end-pill px-4" type="submit" aria-label="Search">
+                  <i class="bi bi-search"></i>
+                </button>
+              </div>
+            </form>
+            <p class="small mt-4 mb-2">Popular searches</p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="allproducts.html?q=gaming+pc" class="search-chip">Gaming PC</a>
+              <a href="allproducts.html?q=mouse" class="search-chip">Mouse</a>
+              <a href="allproducts.html?q=keyboard" class="search-chip">Keyboard</a>
+              <a href="allproducts.html?q=headphones" class="search-chip">Headphones</a>
+              <a href="allproducts.html?q=vr" class="search-chip">VR</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"></script>
+    <script>
+      (function () {
+        var btn = document.getElementById("searchBtn"),
+          modalEl = document.getElementById("searchModal"),
+          canvasEl = document.getElementById("offcanvasNavbar"),
+          input = document.getElementById("searchInput");
+        btn.addEventListener("click", function (e) {
+          e.preventDefault();
+          var modal = bootstrap.Modal.getOrCreateInstance(modalEl);
+          var canvas = bootstrap.Offcanvas.getInstance(canvasEl);
+          if (canvas && canvasEl.classList.contains("show")) {
+            // phone menu is open: close it first, then open the search
+            canvasEl.addEventListener("hidden.bs.offcanvas", function once() {
+              canvasEl.removeEventListener("hidden.bs.offcanvas", once);
+              modal.show();
+            });
+            canvas.hide();
+          } else {
+            modal.show();
+          }
+        });
+        modalEl.addEventListener("shown.bs.modal", function () { input.focus(); });
+      })();
+    </script>
+  <script>
+    (function () {
+      var form = document.getElementById('contactForm'), ok = document.getElementById('sent');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        ok.classList.add('d-none');
+        if (!form.checkValidity()) { form.classList.add('was-validated'); return; }
+        form.reset();
+        form.classList.remove('was-validated');
+        ok.classList.remove('d-none');
+      });
+    })();
+  </script>
+</body>
+
+</html>

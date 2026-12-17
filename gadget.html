@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Gadgets – Starbyte</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans+JP:wght@100..900&family=Pangolin&display=swap" rel="stylesheet">
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+            crossorigin="anonymous" />
+        <!-- Bootstrap Icons -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+            rel="stylesheet" />
+        <!-- general -->
+        <link href="custom.css" rel="stylesheet" />
+        <!-- page css -->
+        <link href="gadget.css" rel="stylesheet" />
+    </head>
+
+    <body class="gadgets">
+        <!-- nav: Bootstrap "Offcanvas navbar" -->
+    <nav class="navbar navbar-expand-md bg-primary sticky-top">
+      <div class="container">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+          aria-controls="offcanvasNavbar"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <a class="navbar-brand" href="index.html" aria-label="Starbyte home">
+          <img src="Rectangle 20.png" class="brand-logo" width="100" height="60" alt="" />
+        </a>
+                <!-- cart: phones only, right side -->
+                <a href="order-history.html" class="icon-btn d-md-none" aria-label="Cart"><i class="bi bi-cart3"></i></a>
+                <div
+                    class="offcanvas offcanvas-start"
+                    tabindex="-1"
+                    id="offcanvasNavbar"
+                    aria-labelledby="offcanvasNavbarLabel">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Starbyte</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body align-items-md-center">
+                        <ul class="navbar-nav mx-auto">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="gadget.html">Gadgets</a>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="membership.html">Membership</a></li>
+                            <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                            <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                        </ul>
+                        <div class="nav-icons d-flex gap-2">
+                            <a href="#" class="icon-btn" id="searchBtn" aria-label="Search"><i class="bi bi-search"></i></a>
+                            <a href="profile.html" class="icon-btn" aria-label="My account"><i class="bi bi-person"></i></a>
+                            <a href="order-history.html" class="icon-btn d-none d-md-grid" aria-label="Cart"><i class="bi bi-cart3"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <!-- nav end -->
+
+        <!-- hero -->
+        <div class="section1 py-5">
+            <div class="container py-lg-4">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <h1 class="display-5 fw-bold text-primary-emphasis">Gear built for the next orbit.</h1>
+                        <p class="mb-4">
+                            Desktop PCs, earphones, mice and everyday accessories, tested by us and shipped across
+                            Malaysia in 2 days.
+                        </p>
+                        <div class="d-flex flex-wrap gap-2 mb-4">
+                            <a href="gadget.html" class="btn btn-primary">Shop gadgets</a>
+                            <a href="membership.html" class="btn btn-outline-light">Join membership</a>
+                        </div>
+                        <div class="stats d-flex gap-4">
+                            <div>
+                                <strong class="d-block">1,200+</strong
+                                ><span class="small text-body-secondary">products</span>
+                            </div>
+                            <div>
+                                <strong class="d-block">24 mo</strong
+                                ><span class="small text-body-secondary">PC warranty</span>
+                            </div>
+                            <div>
+                                <strong class="d-block">2 days</strong
+                                ><span class="small text-body-secondary">delivery</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 text-center">
+                        <svg class="orbit" viewBox="0 0 420 420" role="img" aria-label="Orbit of Starbyte products">
+                            <defs>
+                                <radialGradient id="core">
+                                    <stop offset="0" stop-color="#56e4ff" />
+                                    <stop offset=".55" stop-color="#7a4dff" stop-opacity=".7" />
+                                    <stop offset="1" stop-color="#7a4dff" stop-opacity="0" />
+                                </radialGradient>
+                            </defs>
+                            <circle cx="210" cy="210" r="190" class="ring dash" />
+                            <circle cx="210" cy="210" r="140" class="ring dash" />
+                            <circle cx="210" cy="210" r="90" class="ring" />
+                            <circle cx="210" cy="210" r="75" fill="url(#core)" />
+                            <g class="sat" transform="translate(188 -2)">
+                                <rect width="44" height="44" rx="12" />
+                                <g transform="translate(10 10)">
+                                    <rect x="7" y="3" width="10" height="18" rx="2" />
+                                    <circle cx="12" cy="8" r="1.5" />
+                                    <path d="M9.5 15h5M9.5 18h5" />
+                                </g>
+                            </g>
+                            <g class="sat" transform="translate(378 188)">
+                                <rect width="44" height="44" rx="12" />
+                                <g transform="translate(10 10)">
+                                    <path d="M5 14v-2a7 7 0 0 1 14 0v2" />
+                                    <rect x="4" y="14" width="4" height="6" rx="2" />
+                                    <rect x="16" y="14" width="4" height="6" rx="2" />
+                                </g>
+                            </g>
+                            <g class="sat" transform="translate(188 378)">
+                                <rect width="44" height="44" rx="12" />
+                                <g transform="translate(10 10)">
+                                    <rect x="7" y="3" width="10" height="18" rx="5" />
+                                    <path d="M12 3v7M7 10h10" />
+                                </g>
+                            </g>
+                            <g class="sat" transform="translate(-2 188)">
+                                <rect width="44" height="44" rx="12" />
+                                <g transform="translate(10 10)">
+                                    <rect x="2" y="7" width="20" height="10" rx="2" />
+                                    <path d="M6 11h1M10 11h1M14 11h1M18 11h1M7 14h10" />
+                                </g>
+                            </g>
+                            <g class="sat" transform="translate(287 287)">
+                                <rect width="44" height="44" rx="12" />
+                                <g transform="translate(10 10)">
+                                    <rect x="5" y="3" width="14" height="18" rx="3" />
+                                    <path d="M13 7l-3 5h3l-2 5" />
+                                </g>
+                            </g>
+                            <g class="sat" transform="translate(89 89)">
+                                <rect width="44" height="44" rx="12" />
+                                <g transform="translate(10 10)">
+                                    <rect x="4" y="5" width="16" height="11" rx="1.5" />
+                                    <path d="M2 19h20" />
+                                </g>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- featured -->
+        <div class="section2 pb-4">
+            <div class="container">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="h4 mb-0">Featured Products</h2>
+                    <a href="allproducts.html" class="view-all">View all</a>
+                </div>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                    <div class="col">
+                        <div class="card card-light h-100">
+                            <img
+                                src="image 1 (1).png"
+                                class="card-img-top"
+                                alt="Nova X1 Gaming PC" />
+                            <div class="card-body">
+                                <span class="badge text-bg-primary mb-2">PC</span>
+                                <h5 class="card-title">Nova X1 Gaming PC</h5>
+                            </div>
+                            <div class="card-footer d-flex justify-content-between align-items-center">
+                                <span class="fw-bold">RM 5,999</span><a href="product-detail.html" class="btn btn-primary btn-sm">Add</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card card-light h-100">
+                            <img
+                                src="image 2.png"
+                                class="card-img-top"
+                                alt="Pulse ANC Earphones" />
+                            <div class="card-body">
+                                <span class="badge text-bg-primary mb-2">Audio</span>
+                                <h5 class="card-title">Pulse ANC Earphones</h5>
+                            </div>
+                            <div class="card-footer d-flex justify-content-between align-items-center">
+                                <span class="fw-bold">RM 349</span><a href="product-detail.html" class="btn btn-primary btn-sm">Add</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card card-light h-100">
+                            <img
+                                src="image 4.png"
+                                class="card-img-top"
+                                alt="Zero Wireless Mouse" />
+                            <div class="card-body">
+                                <span class="badge text-bg-primary mb-2">Mouse</span>
+                                <h5 class="card-title">Zero Wireless Mouse</h5>
+                            </div>
+                            <div class="card-footer d-flex justify-content-between align-items-center">
+                                <span class="fw-bold">RM 229</span><a href="product-detail.html" class="btn btn-primary btn-sm">Add</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card card-light h-100">
+                            <img
+                                src="image 6.png"
+                                class="card-img-top"
+                                alt="Flux 75 Keyboard" />
+                            <div class="card-body">
+                                <span class="badge text-bg-primary mb-2">Keyboard</span>
+                                <h5 class="card-title">Flux 75 Keyboard</h5>
+                            </div>
+                            <div class="card-footer d-flex justify-content-between align-items-center">
+                                <span class="fw-bold">RM 389</span><a href="product-detail.html" class="btn btn-primary btn-sm">Add</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- new arrivals -->
+        <div class="section3 pb-5">
+            <div class="container">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="h4 mb-0">New Arrivals</h2>
+                    <a href="allproducts.html" class="view-all">View all</a>
+                </div>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                    <div class="col">
+                        <div class="card card-light h-100">
+                            <img src="Frame 62(1).png" class="card-img-top" alt="Aero Laptop 14" />
+                            <div class="card-body">
+                                <span class="badge text-bg-primary mb-2">Laptop</span>
+                                <h5 class="card-title">Aero Laptop 14</h5>
+                            </div>
+                            <div class="card-footer d-flex justify-content-between align-items-center">
+                                <span class="fw-bold">RM 3,499</span><a href="product-detail.html" class="btn btn-primary btn-sm">Add</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card card-light h-100">
+                            <img src="Frame 67.png" class="card-img-top" alt="Nano Buds" />
+                            <div class="card-body">
+                                <span class="badge text-bg-primary mb-2">Audio</span>
+                                <h5 class="card-title">Nano Buds</h5>
+                            </div>
+                            <div class="card-footer d-flex justify-content-between align-items-center">
+                                <span class="fw-bold">RM 199</span><a href="product-detail.html" class="btn btn-primary btn-sm">Add</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card card-light h-100">
+                            <img
+                                src="Frame 72.png"
+                                class="card-img-top"
+                                alt="Pad XL Mouse Mat" />
+                            <div class="card-body">
+                                <span class="badge text-bg-primary mb-2">Desk</span>
+                                <h5 class="card-title">Pad XL Mouse Mat</h5>
+                            </div>
+                            <div class="card-footer d-flex justify-content-between align-items-center">
+                                <span class="fw-bold">RM 69</span><a href="product-detail.html" class="btn btn-primary btn-sm">Add</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card card-light h-100">
+                            <img src="Frame 77.png" class="card-img-top" alt="Link USB-C Hub" />
+                            <div class="card-body">
+                                <span class="badge text-bg-primary mb-2">Hub</span>
+                                <h5 class="card-title">Link USB-C Hub</h5>
+                            </div>
+                            <div class="card-footer d-flex justify-content-between align-items-center">
+                                <span class="fw-bold">RM 149</span><a href="#" class="btn btn-primary btn-sm">Add</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- footer -->
+    <div class="footer">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-md-6">
+            <div class="footer-logo">
+              <span>STARBYTE</span>
+            </div>
+            <p class="tagline">TECH TODAY . BETTER TOMORROW.</p>
+            <p class="sub-tagline">Discover smarter technology.<br />Experience better living.</p>
+          </div>
+        <div class="col-md-3">
+          <h5 class="footer-title">EXPLORE</h5>
+          <ul class="list-unstyled mb-0">
+            <li><span>Product</span><a href="gadget.html" class="p-1 lh-1" aria-label="Go to Product"><i class="bi bi-arrow-right"></i></a></li>
+            <li><span>Membership</span><a href="membership.html" class="p-1 lh-1" aria-label="Go to Membership"><i class="bi bi-arrow-right"></i></a></li>
+            <li><span>About</span><a href="aboutus.html" class="p-1 lh-1" aria-label="Go to About"><i class="bi bi-arrow-right"></i></a></li>
+            <li><span>Special Offer</span><a href="index.html" class="p-1 lh-1" aria-label="Go to Special Offer"><i class="bi bi-arrow-right"></i></a></li>
+          </ul>
+        </div>
+                    <div class="col-md-3">
+                        <h5 class="footer-title">STAY CONNECTED</h5>
+                        <p class="small">Get the latest updates and our newest offers.</p>
+                        <div class="input-group input-group-sm">
+                            <input
+                                type="email"
+                                class="form-control rounded-start-pill ps-3"
+                                placeholder="Email address"
+                                aria-label="Email address" />
+                            <button class="btn btn-primary rounded-end-pill px-3" type="button" aria-label="Send">
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+            <div class="social d-flex gap-2 mt-3">
+              <a href="https://www.instagram.com/" class="btn btn-outline-light rounded-circle" aria-label="Instagram"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="https://www.tiktok.com/" class="btn btn-outline-light rounded-circle" aria-label="TikTok"
+                ><i class="bi bi-tiktok"></i
+              ></a>
+              <a href="https://www.facebook.com/" class="btn btn-outline-light rounded-circle" aria-label="Facebook"
+                ><i class="bi bi-facebook"></i
+              ></a>
+            </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">Terms &amp; Conditions | Cookies Policy | Privacy Policy</div>
+                    <div class="col-md-6 text-md-end">Copyright &copy; 2026, Starbyte</div>
+                </div>
+            </div>
+        </div>
+    <!-- search pop-out: Bootstrap "Modal" -->
+    <div class="modal fade search-modal" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header border-0 pb-0">
+            <h2 class="modal-title h5" id="searchModalLabel">Search Starbyte</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <form action="allproducts.html" method="get" role="search">
+              <div class="input-group input-group-lg">
+                <input
+                  type="search"
+                  class="form-control rounded-start-pill ps-4"
+                  id="searchInput"
+                  name="q"
+                  placeholder="Search gadgets, PCs, accessories..."
+                  aria-label="Search"
+                  autocomplete="off" />
+                <button class="btn btn-primary rounded-end-pill px-4" type="submit" aria-label="Search">
+                  <i class="bi bi-search"></i>
+                </button>
+              </div>
+            </form>
+            <p class="small mt-4 mb-2">Popular searches</p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="allproducts.html?q=gaming+pc" class="search-chip">Gaming PC</a>
+              <a href="allproducts.html?q=mouse" class="search-chip">Mouse</a>
+              <a href="allproducts.html?q=keyboard" class="search-chip">Keyboard</a>
+              <a href="allproducts.html?q=headphones" class="search-chip">Headphones</a>
+              <a href="allproducts.html?q=vr" class="search-chip">VR</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+            crossorigin="anonymous"></script>
+    <script>
+      (function () {
+        var btn = document.getElementById("searchBtn"),
+          modalEl = document.getElementById("searchModal"),
+          canvasEl = document.getElementById("offcanvasNavbar"),
+          input = document.getElementById("searchInput");
+        btn.addEventListener("click", function (e) {
+          e.preventDefault();
+          var modal = bootstrap.Modal.getOrCreateInstance(modalEl);
+          var canvas = bootstrap.Offcanvas.getInstance(canvasEl);
+          if (canvas && canvasEl.classList.contains("show")) {
+            // phone menu is open: close it first, then open the search
+            canvasEl.addEventListener("hidden.bs.offcanvas", function once() {
+              canvasEl.removeEventListener("hidden.bs.offcanvas", once);
+              modal.show();
+            });
+            canvas.hide();
+          } else {
+            modal.show();
+          }
+        });
+        modalEl.addEventListener("shown.bs.modal", function () { input.focus(); });
+      })();
+    </script>
+    </body>
+</html>

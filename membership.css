@@ -1,0 +1,60 @@
+/* membership page only */
+.section1 img {
+    height: 360px;
+    object-fit: cover;
+}
+.section2 {
+    background: radial-gradient(circle at 50% 0%, rgba(122, 77, 255, 0.25), transparent 60%);
+}
+.intro-text {
+    max-width: 640px;
+    color: #fff;
+}
+.narrow {
+    max-width: 640px;
+    font-size: 0.92rem;
+    color: #fff;
+}
+.tile .card-body p,
+.tile .card-body span {
+    color: #fff;
+}
+.tile .card-body span {
+    opacity: 1 !important;
+}
+
+/* member benefit tiles: one continuous gradient, light lilac -> violet -> deep purple -> near black */
+.tile {
+    border: 0;
+}
+.tile.tile-1 {
+    background: linear-gradient(90deg, #c9bde8, #8b5cf6);
+}
+.tile.tile-2 {
+    background: linear-gradient(90deg, #8b5cf6, #46207f);
+}
+.tile.tile-3 {
+    background: linear-gradient(90deg, #46207f, #1c1132);
+}
+.tile.tile-4 {
+    background: linear-gradient(90deg, #1c1132, #0a0614);
+    border: 1px solid rgba(165, 139, 255, 0.2);
+}
+.vip-band {
+    background:
+        url("Frame 377.png") center/ cover;
+    
+}
+.vip-card {
+    max-width: 420px;
+    border-radius: 1.25rem;
+    box-shadow: 0 0 40px rgba(122, 77, 255, 0.5);
+}
+
+.section5 .card-light .card-title,
+.section5 .card-light .card-text {
+    color: #000;
+}
+.vip-card .card-text {
+    color: #fff;
+}

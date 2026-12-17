@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>All Products – Starbyte</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans+JP:wght@100..900&family=Pangolin&display=swap" rel="stylesheet">
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+            crossorigin="anonymous" />
+        <!-- Bootstrap Icons -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+            rel="stylesheet" />
+        <!-- general -->
+        <link href="custom.css" rel="stylesheet" />
+        <!-- page css -->
+        <link href="allproducts.css" rel="stylesheet" />
+    </head>
+
+    <body class="all-products">
+        <!-- nav: Bootstrap "Offcanvas navbar" -->
+    <nav class="navbar navbar-expand-md bg-primary sticky-top">
+      <div class="container">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+          aria-controls="offcanvasNavbar"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <a class="navbar-brand" href="index.html" aria-label="Starbyte home">
+          <img src="Rectangle 20.png" class="brand-logo" width="100" height="60" alt="" />
+        </a>
+                <!-- cart: phones only, right side -->
+                <a href="order-history.html" class="icon-btn d-md-none" aria-label="Cart"><i class="bi bi-cart3"></i></a>
+                <div
+                    class="offcanvas offcanvas-start"
+                    tabindex="-1"
+                    id="offcanvasNavbar"
+                    aria-labelledby="offcanvasNavbarLabel">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Starbyte</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body align-items-md-center">
+                        <ul class="navbar-nav mx-auto">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="gadget.html">Gadgets</a>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="membership.html">Membership</a></li>
+                            <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                            <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                        </ul>
+                        <div class="nav-icons d-flex gap-2">
+                            <a href="#" class="icon-btn" id="searchBtn" aria-label="Search"><i class="bi bi-search"></i></a>
+                            <a href="profile.html" class="icon-btn" aria-label="My account"><i class="bi bi-person"></i></a>
+                            <a href="order-history.html" class="icon-btn d-none d-md-grid" aria-label="Cart"><i class="bi bi-cart3"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <!-- nav end -->
+
+        <div class="section1 py-5">
+            <div class="container">
+                <div class="d-flex justify-content-between align-items-end mb-4">
+                    <div>
+                        <h1 class="h3 fw-bold mb-1">All Products</h1>
+                        <p class="small mb-0" id="count">9 products</p>
+                    </div>
+                    <select class="form-select w-auto" id="sort" aria-label="Sort products">
+                        <option value="featured" selected>Sort: Featured</option>
+                        <option value="low">Price: Low to High</option>
+                        <option value="high">Price: High to Low</option>
+                        <option value="name">Name A to Z</option>
+                    </select>
+                </div>
+
+                <div class="row g-4">
+                    <!-- filters: Bootstrap form-check + form-range inside a card -->
+                    <div class="col-lg-3">
+                        <div class="card filter-card">
+                            <div class="card-body">
+                                <h2 class="h6 fw-bold mb-3">Category</h2>
+                                <div class="form-check">
+                                    <input
+                                        class="form-check-input"
+                                        type="checkbox"
+                                        name="cat"
+                                        value="all"
+                                        id="cat-all"
+                                        checked /><label class="form-check-label" for="cat-all">All Products</label>
+                                </div>
+                                <div class="form-check">
+                                    <input
+                                        class="form-check-input"
+                                        type="checkbox"
+                                        name="cat"
+                                        value="computers"
+                                        id="cat-computers" /><label class="form-check-label" for="cat-computers"
+                                        >Computers</label
+                                    >
+                                </div>
+                                <div class="form-check">
+                                    <input
+                                        class="form-check-input"
+                                        type="checkbox"
+                                        name="cat"
+                                        value="headphones"
+                                        id="cat-headphones" /><label class="form-check-label" for="cat-headphones"
+                                        >Headphones</label
+                                    >
+                                </div>
+                                <div class="form-check">
+                                    <input
+                                        class="form-check-input"
+                                        type="checkbox"
+                                        name="cat"
+                                        value="accessories"
+                                        id="cat-accessories" /><label class="form-check-label" for="cat-accessories"
+                                        >Accessories</label
+                                    >
+                                </div>
+                                <hr />
+                                <h2 class="h6 fw-bold mb-3">Price range</h2>
+                                <input
+                                    type="range"
+                                    class="form-range"
+                                    min="0"
+                                    max="9000"
+                                    step="100"
+                                    value="9000"
+                                    id="priceRange"
+                                    aria-label="Maximum price" />
+                                <p class="small mb-0" id="priceOut">RM 0 – RM 9,000</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- products: row-cols grid of cards -->
+                    <div class="col-lg-9">
+                        <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4" id="grid">
+                            <div
+                                class="col"
+                                data-i="0"
+                                data-group="computers"
+                                data-price="5999"
+                                data-name="Nova X1 Gaming PC">
+                                <div class="card card-light h-100">
+                                    <div class="card-body pb-2">
+                                        <div class="thumb ratio ratio-4x3">
+                                            <img src="image 1 (1).png" class="object-fit-cover" alt="Nova X1 Gaming PC" />
+                                        </div>
+                                    </div>
+                                    <div class="card-body pt-0">
+                                        <span class="cat text-uppercase">PC</span>
+                                        <h5 class="card-title mb-0">Nova X1 Gaming PC</h5>
+                                    </div>
+                                    <div class="card-footer d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold">RM 5,999</span
+                                        ><a href="product-detail.html" class="btn btn-primary btn-sm">Add</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="col"
+                                data-i="1"
+                                data-group="headphones"
+                                data-price="349"
+                                data-name="Pulse ANC Earphones">
+                                <div class="card card-light h-100">
+                                    <div class="card-body pb-2">
+                                        <div class="thumb ratio ratio-4x3">
+                                            <img src="image 2.png" class="object-fit-cover" alt="Pulse ANC Earphones" />
+                                        </div>
+                                    </div>
+                                    <div class="card-body pt-0">
+                                        <span class="cat text-uppercase">Audio</span>
+                                        <h5 class="card-title mb-0">Pulse ANC Earphones</h5>
+                                    </div>
+                                    <div class="card-footer d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold">RM 349</span
+                                        ><a href="product-detail.html" class="btn btn-primary btn-sm">Add</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="col"
+                                data-i="2"
+                                data-group="accessories"
+                                data-price="229"
+                                data-name="Zero Wireless Mouse">
+                                <div class="card card-light h-100">
+                                    <div class="card-body pb-2">
+                                        <div class="thumb ratio ratio-4x3">
+                                            <img src="image 4.png" class="object-fit-cover" alt="Zero Wireless Mouse" />
+                                        </div>
+                                    </div>
+                                    <div class="card-body pt-0">
+                                        <span class="cat text-uppercase">Mouse</span>
+                                        <h5 class="card-title mb-0">Zero Wireless Mouse</h5>
+                                    </div>
+                                    <div class="card-footer d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold">RM 229</span
+                                        ><a href="product-detail.html" class="btn btn-primary btn-sm">Add</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="col"
+                                data-i="3"
+                                data-group="computers"
+                                data-price="2399"
+                                data-name="Lite Mini Desktop">
+                                <div class="card card-light h-100">
+                                    <div class="card-body pb-2">
+                                        <div class="thumb ratio ratio-4x3">
+                                            <img src="Frame 43.png" class="object-fit-cover" alt="Lite Mini Desktop" />
+                                        </div>
+                                    </div>
+                                    <div class="card-body pt-0">
+                                        <span class="cat text-uppercase">PC</span>
+                                        <h5 class="card-title mb-0">Lite Mini Desktop</h5>
+                                    </div>
+                                    <div class="card-footer d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold">RM 2,399</span
+                                        ><a href="product-detail.html" class="btn btn-primary btn-sm">Add</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="col"
+                                data-i="4"
+                                data-group="headphones"
+                                data-price="459"
+                                data-name="Orbit Open Headset">
+                                <div class="card card-light h-100">
+                                    <div class="card-body pb-2">
+                                        <div class="thumb ratio ratio-4x3">
+                                            <img src="images (5).jpg" class="object-fit-cover" alt="Orbit Open Headset" />
+                                        </div>
+                                    </div>
+                                    <div class="card-body pt-0">
+                                        <span class="cat text-uppercase">Audio</span>
+                                        <h5 class="card-title mb-0">Orbit Open Headset</h5>
+                                    </div>
+                                    <div class="card-footer d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold">RM 459</span
+                                        ><a href="product-detail.html" class="btn btn-primary btn-sm">Add</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="col"
+                                data-i="5"
+                                data-group="accessories"
+                                data-price="179"
+                                data-name="Arc Ergo Mouse">
+                                <div class="card card-light h-100">
+                                    <div class="card-body pb-2">
+                                        <div class="thumb ratio ratio-4x3">
+                                            <img src="shopping.webp" class="object-fit-cover" alt="Arc Ergo Mouse" />
+                                        </div>
+                                    </div>
+                                    <div class="card-body pt-0">
+                                        <span class="cat text-uppercase">Mouse</span>
+                                        <h5 class="card-title mb-0">Arc Ergo Mouse</h5>
+                                    </div>
+                                    <div class="card-footer d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold">RM 179</span
+                                        ><a href="product-detail.html" class="btn btn-primary btn-sm">Add</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="col"
+                                data-i="6"
+                                data-group="accessories"
+                                data-price="389"
+                                data-name="Flux 75 Keyboard">
+                                <div class="card card-light h-100">
+                                    <div class="card-body pb-2">
+                                        <div class="thumb ratio ratio-4x3">
+                                            <img src="keyboard(1).webp" class="object-fit-cover" alt="Flux 75 Keyboard" />
+                                        </div>
+                                    </div>
+                                    <div class="card-body pt-0">
+                                        <span class="cat text-uppercase">Keyboard</span>
+                                        <h5 class="card-title mb-0">Flux 75 Keyboard</h5>
+                                    </div>
+                                    <div class="card-footer d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold">RM 389</span
+                                        ><a href="product-detail.html" class="btn btn-primary btn-sm">Add</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="col"
+                                data-i="7"
+                                data-group="headphones"
+                                data-price="599"
+                                data-name="Echo Studio Headphones">
+                                <div class="card card-light h-100">
+                                    <div class="card-body pb-2">
+                                        <div class="thumb ratio ratio-4x3">
+                                            <img src="images.jpg" class="object-fit-cover" alt="Echo Studio Headphones" />
+                                        </div>
+                                    </div>
+                                    <div class="card-body pt-0">
+                                        <span class="cat text-uppercase">Audio</span>
+                                        <h5 class="card-title mb-0">Echo Studio Headphones</h5>
+                                    </div>
+                                    <div class="card-footer d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold">RM 599</span
+                                        ><a href="product-detail.html" class="btn btn-primary btn-sm">Add</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="col"
+                                data-i="8"
+                                data-group="accessories"
+                                data-price="119"
+                                data-name="Volt 65W GaN Charger">
+                                <div class="card card-light h-100">
+                                    <div class="card-body pb-2">
+                                        <div class="thumb ratio ratio-4x3">
+                                            <img src="shopping (1).webp" class="object-fit-cover" alt="Volt 65W GaN Charger" />
+                                        </div>
+                                    </div>
+                                    <div class="card-body pt-0">
+                                        <span class="cat text-uppercase">Charger</span>
+                                        <h5 class="card-title mb-0">Volt 65W GaN Charger</h5>
+                                    </div>
+                                    <div class="card-footer d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold">RM 119</span
+                                        ><a href="product-detail.html" class="btn btn-primary btn-sm">Add</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- footer -->
+    <div class="footer">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-md-6">
+            <div class="footer-logo">
+              <span>STARBYTE</span>
+            </div>
+            <p class="tagline">TECH TODAY . BETTER TOMORROW.</p>
+            <p class="sub-tagline">Discover smarter technology.<br />Experience better living.</p>
+          </div>
+        <div class="col-md-3">
+          <h5 class="footer-title">EXPLORE</h5>
+          <ul class="list-unstyled mb-0">
+            <li><span>Product</span><a href="gadget.html" class="p-1 lh-1" aria-label="Go to Product"><i class="bi bi-arrow-right"></i></a></li>
+            <li><span>Membership</span><a href="membership.html" class="p-1 lh-1" aria-label="Go to Membership"><i class="bi bi-arrow-right"></i></a></li>
+            <li><span>About</span><a href="aboutus.html" class="p-1 lh-1" aria-label="Go to About"><i class="bi bi-arrow-right"></i></a></li>
+            <li><span>Special Offer</span><a href="index.html" class="p-1 lh-1" aria-label="Go to Special Offer"><i class="bi bi-arrow-right"></i></a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5 class="footer-title">STAY CONNECTED</h5>
+          <p class="small">Get the latest updates and our newest offers.</p>
+          <div class="input-group input-group-sm">
+            <input type="email" class="form-control rounded-start-pill ps-3" placeholder="Email address" aria-label="Email address">
+            <button class="btn btn-primary rounded-end-pill px-3" type="button" aria-label="Send"><i class="bi bi-arrow-right"></i></button>
+          </div>
+            <div class="social d-flex gap-2 mt-3">
+              <a href="https://www.instagram.com/" class="btn btn-outline-light rounded-circle" aria-label="Instagram"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="https://www.tiktok.com/" class="btn btn-outline-light rounded-circle" aria-label="TikTok"
+                ><i class="bi bi-tiktok"></i
+              ></a>
+              <a href="https://www.facebook.com/" class="btn btn-outline-light rounded-circle" aria-label="Facebook"
+                ><i class="bi bi-facebook"></i></a>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+        <div class="copyright">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">Terms &amp; Conditions | Cookies Policy | Privacy Policy</div>
+                    <div class="col-md-6 text-md-end">Copyright &copy; 2026, Starbyte</div>
+                </div>
+            </div>
+        </div>
+    <!-- search pop-out: Bootstrap "Modal" -->
+    <div class="modal fade search-modal" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header border-0 pb-0">
+            <h2 class="modal-title h5" id="searchModalLabel">Search Starbyte</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <form action="allproducts.html" method="get" role="search">
+              <div class="input-group input-group-lg">
+                <input
+                  type="search"
+                  class="form-control rounded-start-pill ps-4"
+                  id="searchInput"
+                  name="q"
+                  placeholder="Search gadgets, PCs, accessories..."
+                  aria-label="Search"
+                  autocomplete="off" />
+                <button class="btn btn-primary rounded-end-pill px-4" type="submit" aria-label="Search">
+                  <i class="bi bi-search"></i>
+                </button>
+              </div>
+            </form>
+            <p class="small mt-4 mb-2">Popular searches</p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="allproducts.html?q=gaming+pc" class="search-chip">Gaming PC</a>
+              <a href="allproducts.html?q=mouse" class="search-chip">Mouse</a>
+              <a href="allproducts.html?q=keyboard" class="search-chip">Keyboard</a>
+              <a href="allproducts.html?q=headphones" class="search-chip">Headphones</a>
+              <a href="allproducts.html?q=vr" class="search-chip">VR</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+            crossorigin="anonymous"></script>
+    <script>
+      (function () {
+        var btn = document.getElementById("searchBtn"),
+          modalEl = document.getElementById("searchModal"),
+          canvasEl = document.getElementById("offcanvasNavbar"),
+          input = document.getElementById("searchInput");
+        btn.addEventListener("click", function (e) {
+          e.preventDefault();
+          var modal = bootstrap.Modal.getOrCreateInstance(modalEl);
+          var canvas = bootstrap.Offcanvas.getInstance(canvasEl);
+          if (canvas && canvasEl.classList.contains("show")) {
+            // phone menu is open: close it first, then open the search
+            canvasEl.addEventListener("hidden.bs.offcanvas", function once() {
+              canvasEl.removeEventListener("hidden.bs.offcanvas", once);
+              modal.show();
+            });
+            canvas.hide();
+          } else {
+            modal.show();
+          }
+        });
+        modalEl.addEventListener("shown.bs.modal", function () { input.focus(); });
+      })();
+    </script>
+        <script>
+            (function () {
+                var grid = document.getElementById("grid"),
+                    items = [].slice.call(grid.children),
+                    cats = [].slice.call(document.querySelectorAll("input[name=cat]")),
+                    range = document.getElementById("priceRange"),
+                    out = document.getElementById("priceOut"),
+                    sort = document.getElementById("sort"),
+                    count = document.getElementById("count");
+                function update() {
+                    var on = cats
+                        .filter(function (c) {
+                            return c.checked && c.value !== "all";
+                        })
+                        .map(function (c) {
+                            return c.value;
+                        });
+                    var max = +range.value,
+                        shown = 0;
+                    out.textContent = "RM 0 – RM " + max.toLocaleString("en-MY");
+                    items.forEach(function (el) {
+                        var ok = (!on.length || on.indexOf(el.dataset.group) > -1) && +el.dataset.price <= max;
+                        el.classList.toggle("d-none", !ok);
+                        if (ok) shown++;
+                    });
+                    count.textContent = shown + (shown === 1 ? " product" : " products");
+                }
+                cats.forEach(function (c) {
+                    c.addEventListener("change", function () {
+                        if (c.value === "all") {
+                            if (c.checked)
+                                cats.forEach(function (x) {
+                                    if (x !== c) x.checked = false;
+                                });
+                            else c.checked = true;
+                        } else {
+                            cats[0].checked = false;
+                            if (
+                                !cats.some(function (x) {
+                                    return x.checked;
+                                })
+                            )
+                                cats[0].checked = true;
+                        }
+                        update();
+                    });
+                });
+                range.addEventListener("input", update);
+                sort.addEventListener("change", function () {
+                    var v = sort.value,
+                        arr = items.slice();
+                    if (v === "low")
+                        arr.sort(function (a, b) {
+                            return a.dataset.price - b.dataset.price;
+                        });
+                    else if (v === "high")
+                        arr.sort(function (a, b) {
+                            return b.dataset.price - a.dataset.price;
+                        });
+                    else if (v === "name")
+                        arr.sort(function (a, b) {
+                            return a.dataset.name.localeCompare(b.dataset.name);
+                        });
+                    else
+                        arr.sort(function (a, b) {
+                            return a.dataset.i - b.dataset.i;
+                        });
+                    arr.forEach(function (el) {
+                        grid.appendChild(el);
+                    });
+                });
+                update();
+            })();
+        </script>
+    </body>
+</html>

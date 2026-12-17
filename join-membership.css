@@ -1,0 +1,34 @@
+/* join membership page only */
+.join-membership {
+    background: radial-gradient(circle at 0% 20%, rgba(122, 77, 255, 0.22), transparent 40%), var(--sb-bg);
+}
+.join-form .form-label {
+    font-weight: 700;
+    font-size: 0.8rem;
+    margin-bottom: 0.4rem;
+}
+.join-form .req {
+    color: #b79bff;
+    margin-left: 0.15rem;
+}
+.join-form .form-control,
+.join-form .form-select {
+    background-color: #07041a;
+    border-color: #5b5870;
+    color: #fff;
+    border-radius: 0.25rem;
+    padding: 0.6rem 0.8rem;
+}
+.join-form .form-control:focus,
+.join-form .form-select:focus {
+    border-color: var(--sb-lilac);
+    box-shadow: 0 0 0 0.2rem rgba(122, 77, 255, 0.25);
+}
+.join-form .terms p {
+    color: #fff;
+    font-weight: 600;
+    max-width: 78ch;
+}
+.join-form .btn-primary {
+    font-size: 0.75rem;
+}

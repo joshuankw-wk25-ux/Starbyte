@@ -1,0 +1,148 @@
+/* homepage only – styles Bootstrap components with the Starbyte theme */
+
+/* hero (carousel) */
+.section1 .carousel-item img {
+    height: 560px;
+    object-fit: cover;
+}
+.section1 .carousel-item::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(10, 6, 20, 0.25), rgba(10, 6, 20, 0.7));
+}
+.section1 .carousel-caption {
+    z-index: 2;
+    top: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.section1 .carousel-caption h1 {
+    font-family: var(--sb-display);
+    font-weight: 800;
+    color: #fff;
+}
+.section1 .carousel-caption .lead {
+    color: #ecebff;
+    margin-bottom: 1.4rem;
+}
+.section1 .carousel-indicators {
+    z-index: 3;
+    margin-bottom: 1.5rem;
+}
+.section1 .carousel-indicators [data-bs-target] {
+    width: 44px;
+    height: 4px;
+    border: 0;
+    border-radius: 4px;
+    background: #fff;
+}
+.section1 .carousel-control-prev,
+.section1 .carousel-control-next {
+    z-index: 3;
+    width: 8%;
+}
+
+/* about */
+.section2 {
+    background: radial-gradient(circle at 80% 0%, rgba(122, 77, 255, 0.22), transparent 55%);
+}
+.section2 .about-img {
+    border: 3px solid #7a4dff;
+    box-shadow: 0 0 40px rgba(122, 77, 255, 0.4);
+}
+.section2 .text-primary-emphasis {
+    color: var(--sb-lilac) !important;
+}
+
+/* product cards: Bootstrap card variables */
+.section3 .card {
+    --bs-card-bg: #ebe6ff;
+    --bs-card-color: #1a1238;
+    --bs-card-title-color: #1a1238;
+    --bs-card-border-width: 0;
+    --bs-card-border-radius: 1rem;
+    --bs-card-inner-border-radius: 1rem;
+    --bs-card-cap-bg: transparent;
+    --bs-card-spacer-y: 0.9rem;
+    box-shadow: 0 0 28px rgba(122, 77, 255, 0.28);
+}
+.section3 .card-img-top {
+    height: 170px;
+    object-fit: cover;
+}
+.section3 .card-title {
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+}
+.section3 .card-footer {
+    border-top: 0;
+    padding-top: 0;
+    padding-bottom: 1rem;
+}
+.section3 .badge {
+    --bs-primary-rgb: 109, 61, 245;
+}
+
+.section3 .card-footer .fw-bold {
+    color: #151040;
+}
+
+/* features */
+.feature-icon {
+    font-size: 2.6rem;
+    color: var(--sb-lilac);
+}
+.section4 p {
+    max-width: 300px;
+    font-size: 0.9rem;
+}
+
+/* subscribe */
+.section5 {
+    background: radial-gradient(ellipse at 50% 100%, rgba(122, 77, 255, 0.3), transparent 65%);
+}
+.section5 .form-control,
+.footer .form-control {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: var(--sb-line);
+    color: var(--sb-text);
+}
+.section5 .form-control::placeholder,
+.footer .form-control::placeholder {
+    color: var(--sb-muted);
+}
+.section5 .form-control:focus,
+.footer .form-control:focus {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: var(--sb-lilac);
+    box-shadow: none;
+}
+
+/* footer (Bootstrap list-unstyled, input-group and buttons) */
+.footer .list-unstyled li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.55rem 0;
+    border-bottom: 1px solid var(--sb-line);
+}
+.footer .list-unstyled a,
+.footer .list-unstyled i {
+    color: var(--sb-text);
+}
+.footer .social .btn {
+    --bs-btn-border-color: rgba(165, 139, 255, 0.28);
+    --bs-btn-hover-bg: #7a4dff;
+    --bs-btn-hover-border-color: #7a4dff;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    display: grid;
+    place-items: center;
+    font-size: 0.85rem;
+}
